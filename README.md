@@ -2,6 +2,12 @@
 
 A desktop viewer for reviewing the Voynich Manuscript page by page. It pairs the manuscript scan with a numbered glyph transcription and lets you draw, resize, and rearrange word crops.
 
+## My reading hypothesis
+
+I think the words in the Voynich Manuscript may be written in reverse and that each page may be meant to be read upwards. Start on the lowest line, read from right to left, and take the glyphs within each word from right to left too. Then move up one line and repeat until you reach the top of the page.
+
+The viewer lets me explore this hypothesis on the same scan. **Read upwards** changes the line order in the transcription, and **Bottom to top** and **Flip all words** let me inspect the word crops in the proposed orientation. I can compare recurring words and glyph sequences across folios under different reading orders.
+
 ## Setup
 
 The viewer uses Python 3, Tk, Poppler's `pdfinfo` and `pdftoppm`, and the DejaVu Sans fonts. On Debian or Ubuntu:
