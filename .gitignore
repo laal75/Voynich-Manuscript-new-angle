@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/.agents/
+/.aws/
+/.codex/
+/Letters/
+/non-assitance/
+/qwen4_transcription/
+/word-image-exports/
+/assistated/VoynichDuctus/
+/assistated/voynich-units/
+/assistated/voynich-manuscript-decipher/

@@ -1,0 +1,5040 @@
+{
+  "source": "VoynichDuctus",
+  "pdf": "Voynich_Manuscript.pdf",
+  "pages": {
+    "3": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f1r.jpg",
+        "pdf_size": [
+          1116,
+          1537
+        ],
+        "source_size": [
+          2500,
+          3168
+        ],
+        "inverse": [
+          2.0351419611,
+          -0.0003899163,
+          240.722488191,
+          0.0016204208,
+          2.0331288314,
+          37.1089957131
+        ],
+        "p90_px": 2.6,
+        "matches": 99
+      }
+    ],
+    "4": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f1v.jpg",
+        "pdf_size": [
+          1091,
+          1537
+        ],
+        "source_size": [
+          2400,
+          3250
+        ],
+        "inverse": [
+          2.0987978067,
+          -0.006050437,
+          8.7363152922,
+          0.0307068241,
+          2.0813855076,
+          25.819417078
+        ],
+        "p90_px": null,
+        "matches": 90
+      }
+    ],
+    "5": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f2r.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          2400,
+          3362
+        ],
+        "inverse": [
+          2.1669157347,
+          -0.0169322955,
+          82.5411899432,
+          0.0171335817,
+          2.1679172747,
+          27.5565257058
+        ],
+        "p90_px": 1.71,
+        "matches": 76
+      }
+    ],
+    "6": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f2v.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          2400,
+          3289
+        ],
+        "inverse": [
+          2.1102236655,
+          -0.051094714,
+          52.4195374449,
+          0.0528509213,
+          2.0988868634,
+          7.6616420613
+        ],
+        "p90_px": 4.77,
+        "matches": 72
+      }
+    ],
+    "7": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f3r.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          2400,
+          3362
+        ],
+        "inverse": [
+          2.1777481261,
+          -0.0224166375,
+          85.586381843,
+          0.0223005489,
+          2.1731646103,
+          19.4685902756
+        ],
+        "p90_px": 2.79,
+        "matches": 80
+      }
+    ],
+    "8": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f3v.jpg",
+        "pdf_size": [
+          1087,
+          1537
+        ],
+        "source_size": [
+          2400,
+          3299
+        ],
+        "inverse": [
+          2.124715651,
+          -0.0495778986,
+          68.5403324784,
+          0.0511292651,
+          2.1145352094,
+          -6.5563379282
+        ],
+        "p90_px": 2.59,
+        "matches": 81
+      }
+    ],
+    "9": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f4r.jpg",
+        "pdf_size": [
+          1114,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.44904424,
+          -3.09e-08,
+          -96.0573448687,
+          -0.0001219579,
+          1.4454316011,
+          -83.9174837014
+        ],
+        "p90_px": 0.42,
+        "matches": 50
+      }
+    ],
+    "10": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f4v.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4985379456,
+          -0.0005187131,
+          -281.3712624932,
+          0.0009248934,
+          1.4987663392,
+          -84.6157788105
+        ],
+        "p90_px": 0.0,
+        "matches": 44
+      }
+    ],
+    "11": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f5r.jpg",
+        "pdf_size": [
+          1092,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.63427516,
+          0.0002683094,
+          -152.5971866377,
+          1.8649e-06,
+          1.6314844096,
+          -321.7318858751
+        ],
+        "p90_px": 0.93,
+        "matches": 53
+      }
+    ],
+    "12": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f5v.jpg",
+        "pdf_size": [
+          1101,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5428120739,
+          -0.0002447097,
+          -331.3920315657,
+          -0.0010678506,
+          1.5432646274,
+          -348.5421116167
+        ],
+        "p90_px": 1.05,
+        "matches": 48
+      }
+    ],
+    "13": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f6r.jpg",
+        "pdf_size": [
+          1092,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5255467336,
+          0.0002123995,
+          -134.0673649389,
+          0.0001640709,
+          1.5238287153,
+          -173.2400917483
+        ],
+        "p90_px": 0.11,
+        "matches": 59
+      }
+    ],
+    "14": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f6v.jpg",
+        "pdf_size": [
+          1100,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4654609132,
+          -0.0002276977,
+          -267.1120390266,
+          -0.0007710832,
+          1.4644204609,
+          -198.2955811413
+        ],
+        "p90_px": 0.87,
+        "matches": 51
+      }
+    ],
+    "15": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f7r.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4183857347,
+          0.0002426969,
+          -74.8677510625,
+          -6.16692e-05,
+          1.4156323811,
+          -138.9528253637
+        ],
+        "p90_px": 0.33,
+        "matches": 55
+      }
+    ],
+    "16": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f7v.jpg",
+        "pdf_size": [
+          1100,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4359316053,
+          -0.0004647985,
+          -234.7688329522,
+          0.000467811,
+          1.4351331596,
+          -183.8597184722
+        ],
+        "p90_px": 0.3,
+        "matches": 46
+      }
+    ],
+    "17": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f8r.jpg",
+        "pdf_size": [
+          1101,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4534724593,
+          0.0006861513,
+          -101.3383791522,
+          0.0004372571,
+          1.4520631889,
+          -107.7225425364
+        ],
+        "p90_px": 0.0,
+        "matches": 53
+      }
+    ],
+    "18": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f8v.jpg",
+        "pdf_size": [
+          1110,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4858927936,
+          0.0010631921,
+          -266.6616338603,
+          -0.0006855931,
+          1.4858065477,
+          -216.6017952735
+        ],
+        "p90_px": 0.98,
+        "matches": 47
+      }
+    ],
+    "19": [
+      {
+        "archive": "voynich_scans_part02.zip",
+        "image": "voynich/pages/f9r.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3670544548,
+          0.0004193329,
+          -117.9046137542,
+          -0.0004139957,
+          1.3680528409,
+          -168.2440583149
+        ],
+        "p90_px": 0.76,
+        "matches": 67
+      }
+    ],
+    "20": [
+      {
+        "archive": "voynich_scans_part02.zip",
+        "image": "voynich/pages/f9v.jpg",
+        "pdf_size": [
+          1125,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4692680237,
+          0.0004423213,
+          -310.8734010437,
+          0.0006250349,
+          1.4676019228,
+          -240.3479406672
+        ],
+        "p90_px": 0.8,
+        "matches": 51
+      }
+    ],
+    "21": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f10r.jpg",
+        "pdf_size": [
+          1107,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4887107354,
+          0.0006927349,
+          -132.266259791,
+          0.0010791258,
+          1.4876822816,
+          -166.9400716443
+        ],
+        "p90_px": 0.0,
+        "matches": 58
+      }
+    ],
+    "22": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f10v.jpg",
+        "pdf_size": [
+          1132,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5823435093,
+          0.0009198717,
+          -453.0383383538,
+          0.0009328892,
+          1.588658471,
+          -233.946243205
+        ],
+        "p90_px": 1.77,
+        "matches": 54
+      }
+    ],
+    "23": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f11r.jpg",
+        "pdf_size": [
+          1097,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4230789827,
+          0.0006455246,
+          -72.8966540894,
+          4.00316e-05,
+          1.4233448341,
+          -173.9693588829
+        ],
+        "p90_px": 0.18,
+        "matches": 53
+      }
+    ],
+    "24": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f11v.jpg",
+        "pdf_size": [
+          1135,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5608299961,
+          -0.0008704512,
+          -403.96274101,
+          -0.0005544126,
+          1.5562811317,
+          -139.3026223604
+        ],
+        "p90_px": 0.91,
+        "matches": 41
+      }
+    ],
+    "25": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f13r.jpg",
+        "pdf_size": [
+          1072,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5535052681,
+          0.0010704586,
+          -136.815563196,
+          -0.0007777922,
+          1.5546067843,
+          -253.6455453015
+        ],
+        "p90_px": 0.69,
+        "matches": 45
+      }
+    ],
+    "26": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f13v.jpg",
+        "pdf_size": [
+          1135,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.590765783,
+          -5.03445e-05,
+          -409.4171522042,
+          -0.0001681799,
+          1.5940041425,
+          -287.2754800409
+        ],
+        "p90_px": 1.55,
+        "matches": 42
+      }
+    ],
+    "27": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f14r.jpg",
+        "pdf_size": [
+          1109,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4915178927,
+          0.0004552561,
+          -99.0160102398,
+          0.000433179,
+          1.4914601159,
+          -109.0664228175
+        ],
+        "p90_px": 0.68,
+        "matches": 61
+      }
+    ],
+    "28": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f14v.jpg",
+        "pdf_size": [
+          1141,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5707353263,
+          0.0021755493,
+          -428.6893283891,
+          0.0020569061,
+          1.571337251,
+          -237.3221858093
+        ],
+        "p90_px": 1.34,
+        "matches": 45
+      }
+    ],
+    "29": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f15r.jpg",
+        "pdf_size": [
+          1114,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5043583726,
+          -0.0002025642,
+          -44.8051049438,
+          -0.0024161675,
+          1.5031937662,
+          -86.0112229108
+        ],
+        "p90_px": 0.95,
+        "matches": 48
+      }
+    ],
+    "30": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f15v.jpg",
+        "pdf_size": [
+          1141,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.6210615452,
+          0.0017383982,
+          -482.2577263772,
+          0.0004782678,
+          1.6215411834,
+          -154.2228891022
+        ],
+        "p90_px": 1.38,
+        "matches": 47
+      }
+    ],
+    "31": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f16r.jpg",
+        "pdf_size": [
+          1122,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3433561147,
+          9.7581e-06,
+          -121.1496582181,
+          -0.0011735389,
+          1.3430555716,
+          -150.0470621286
+        ],
+        "p90_px": 0.61,
+        "matches": 68
+      }
+    ],
+    "32": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f16v.jpg",
+        "pdf_size": [
+          1144,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4373025495,
+          0.0005619534,
+          -284.7107508351,
+          -0.0014016502,
+          1.4343323563,
+          -144.7675572987
+        ],
+        "p90_px": 0.17,
+        "matches": 55
+      }
+    ],
+    "33": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f17r.jpg",
+        "pdf_size": [
+          1126,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4306451968,
+          0.0008827501,
+          -168.6919141397,
+          -2.60642e-05,
+          1.4315046976,
+          -157.318831067
+        ],
+        "p90_px": 0.75,
+        "matches": 57
+      }
+    ],
+    "34": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f17v.jpg",
+        "pdf_size": [
+          1134,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3660560548,
+          -0.0006826379,
+          -208.9931589318,
+          -0.0003890265,
+          1.3671609983,
+          -131.9023735261
+        ],
+        "p90_px": 0.23,
+        "matches": 63
+      }
+    ],
+    "35": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f18r.jpg",
+        "pdf_size": [
+          1129,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5029693675,
+          0.000220518,
+          -135.9720523519,
+          0.000397904,
+          1.5025254622,
+          -169.8263757025
+        ],
+        "p90_px": 0.78,
+        "matches": 50
+      }
+    ],
+    "36": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f18v.jpg",
+        "pdf_size": [
+          1150,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4409073496,
+          0.0019218664,
+          -311.6023432587,
+          -0.0002577027,
+          1.4387173113,
+          -230.5706262245
+        ],
+        "p90_px": 0.63,
+        "matches": 53
+      }
+    ],
+    "37": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f19r.jpg",
+        "pdf_size": [
+          1132,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4872723534,
+          -0.0003446197,
+          -161.4040304088,
+          0.0002993193,
+          1.4851646829,
+          -232.1580827617
+        ],
+        "p90_px": 1.18,
+        "matches": 46
+      }
+    ],
+    "38": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f19v.jpg",
+        "pdf_size": [
+          1154,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5508786244,
+          -0.0002691268,
+          -442.2215304208,
+          0.0011626178,
+          1.5477197987,
+          -125.3300812745
+        ],
+        "p90_px": 1.15,
+        "matches": 47
+      }
+    ],
+    "39": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f20r.jpg",
+        "pdf_size": [
+          600,
+          769
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.8244798761,
+          -0.0011489385,
+          -136.6281868121,
+          0.0003828724,
+          2.8192715927,
+          -303.711431179
+        ],
+        "p90_px": 0.36,
+        "matches": 44
+      }
+    ],
+    "40": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f20v.jpg",
+        "pdf_size": [
+          1144,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4994840195,
+          -0.0005570446,
+          -366.5901650955,
+          0.0009920496,
+          1.5007218779,
+          -297.721992826
+        ],
+        "p90_px": 0.98,
+        "matches": 43
+      }
+    ],
+    "41": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f21r.jpg",
+        "pdf_size": [
+          1113,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4412720928,
+          -0.0002124382,
+          -69.2957680611,
+          -0.0008295804,
+          1.4382979729,
+          -307.4750458325
+        ],
+        "p90_px": 0.8,
+        "matches": 52
+      }
+    ],
+    "42": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f21v.jpg",
+        "pdf_size": [
+          1138,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5316382766,
+          0.0007604957,
+          -377.0863209745,
+          -0.0017881497,
+          1.5294922843,
+          -274.0920916997
+        ],
+        "p90_px": 0.98,
+        "matches": 41
+      }
+    ],
+    "43": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f22r.jpg",
+        "pdf_size": [
+          1113,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4810019472,
+          0.0008157732,
+          -58.0519945763,
+          0.0006631579,
+          1.4805724109,
+          -210.0803173827
+        ],
+        "p90_px": 0.49,
+        "matches": 44
+      }
+    ],
+    "44": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f22v.jpg",
+        "pdf_size": [
+          1144,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4781380981,
+          -0.0004592606,
+          -348.3866796735,
+          0.0003623454,
+          1.4774342302,
+          -142.4184193742
+        ],
+        "p90_px": 0.73,
+        "matches": 55
+      }
+    ],
+    "45": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f23r.jpg",
+        "pdf_size": [
+          1129,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4076512506,
+          -0.0001934155,
+          -100.2827473361,
+          0.000147921,
+          1.4075143474,
+          -189.0172032124
+        ],
+        "p90_px": 0.81,
+        "matches": 70
+      }
+    ],
+    "46": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f23v.jpg",
+        "pdf_size": [
+          1145,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4778439209,
+          0.0005635845,
+          -312.8262529793,
+          -0.0001995118,
+          1.4788078827,
+          -241.8055739798
+        ],
+        "p90_px": 0.67,
+        "matches": 51
+      }
+    ],
+    "47": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f24r.jpg",
+        "pdf_size": [
+          1145,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4465513685,
+          0.0003919613,
+          -193.1234932096,
+          -0.0007353179,
+          1.4444556264,
+          -164.3590794831
+        ],
+        "p90_px": 0.73,
+        "matches": 47
+      }
+    ],
+    "48": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f24v.jpg",
+        "pdf_size": [
+          1141,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4719481555,
+          0.0001701075,
+          -317.5885764701,
+          0.0006276468,
+          1.4714047432,
+          -241.361185712
+        ],
+        "p90_px": 1.2,
+        "matches": 45
+      }
+    ],
+    "49": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f25r.jpg",
+        "pdf_size": [
+          1135,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.592401412,
+          -0.0003348586,
+          -209.4769918278,
+          -0.0040033759,
+          1.5949453845,
+          -159.4132405082
+        ],
+        "p90_px": 1.05,
+        "matches": 35
+      }
+    ],
+    "50": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f25v.jpg",
+        "pdf_size": [
+          1164,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5112522078,
+          -0.0008045291,
+          -413.8099089011,
+          0.0006215611,
+          1.5092130097,
+          -147.1270086197
+        ],
+        "p90_px": 1.03,
+        "matches": 48
+      }
+    ],
+    "51": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f26r.jpg",
+        "pdf_size": [
+          1141,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3888850842,
+          2.75001e-05,
+          -100.5576300542,
+          0.0011449076,
+          1.3869660846,
+          -85.0064824514
+        ],
+        "p90_px": 0.0,
+        "matches": 53
+      }
+    ],
+    "52": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f26v.jpg",
+        "pdf_size": [
+          1166,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3724281223,
+          1.49742e-05,
+          -253.6021519557,
+          0.000290005,
+          1.3724408907,
+          -174.3591941018
+        ],
+        "p90_px": 0.6,
+        "matches": 70
+      }
+    ],
+    "53": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f27r.jpg",
+        "pdf_size": [
+          1138,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3463149635,
+          -0.0005648168,
+          -69.4990767477,
+          -0.0015864803,
+          1.3452196918,
+          -70.0582642596
+        ],
+        "p90_px": 0.0,
+        "matches": 53
+      }
+    ],
+    "54": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f27v.jpg",
+        "pdf_size": [
+          1156,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3996574762,
+          0.0003481139,
+          -300.2271160779,
+          0.0004637102,
+          1.3984490956,
+          -190.8552928826
+        ],
+        "p90_px": 0.81,
+        "matches": 61
+      }
+    ],
+    "55": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f28r.jpg",
+        "pdf_size": [
+          1132,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4831249364,
+          -0.0010918003,
+          -106.8843771427,
+          -0.0008138821,
+          1.4835759179,
+          -149.4852114794
+        ],
+        "p90_px": 0.17,
+        "matches": 50
+      }
+    ],
+    "56": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f28v.jpg",
+        "pdf_size": [
+          1166,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5038101436,
+          0.0012866633,
+          -417.2743678171,
+          0.0015742974,
+          1.4991171064,
+          -213.9842372546
+        ],
+        "p90_px": 2.08,
+        "matches": 45
+      }
+    ],
+    "57": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f29r.jpg",
+        "pdf_size": [
+          1131,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4491959361,
+          -0.0012730636,
+          -80.3184870629,
+          -0.000843035,
+          1.4489306037,
+          -241.1753962785
+        ],
+        "p90_px": 0.0,
+        "matches": 52
+      }
+    ],
+    "58": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f29v.jpg",
+        "pdf_size": [
+          1163,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4674166796,
+          0.0003241951,
+          -377.6305919505,
+          1.56383e-05,
+          1.4670613711,
+          -106.1255224786
+        ],
+        "p90_px": 0.86,
+        "matches": 50
+      }
+    ],
+    "59": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f30r.jpg",
+        "pdf_size": [
+          1125,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4351611537,
+          0.0002298852,
+          -76.1434338417,
+          0.0004076746,
+          1.4355455354,
+          -254.8167377914
+        ],
+        "p90_px": 0.34,
+        "matches": 51
+      }
+    ],
+    "60": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f30v.jpg",
+        "pdf_size": [
+          1157,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5045837723,
+          -0.0007572142,
+          -423.3143759112,
+          -0.0003499713,
+          1.5038383332,
+          -223.5344169384
+        ],
+        "p90_px": 1.15,
+        "matches": 53
+      }
+    ],
+    "61": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f31r.jpg",
+        "pdf_size": [
+          1179,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3764514818,
+          0.0004997613,
+          -50.7881768158,
+          0.0017569999,
+          1.3785541033,
+          -167.3719722375
+        ],
+        "p90_px": 0.86,
+        "matches": 60
+      }
+    ],
+    "62": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f31v.jpg",
+        "pdf_size": [
+          1166,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4410706242,
+          -0.000150174,
+          -354.3440312663,
+          -0.0006081232,
+          1.439236525,
+          -233.6019223769
+        ],
+        "p90_px": 0.81,
+        "matches": 54
+      }
+    ],
+    "63": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f32r.jpg",
+        "pdf_size": [
+          1194,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.338738876,
+          0.0006593992,
+          -50.3272734975,
+          0.0002292061,
+          1.3394822916,
+          -75.1504885158
+        ],
+        "p90_px": 0.77,
+        "matches": 53
+      }
+    ],
+    "64": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f32v.jpg",
+        "pdf_size": [
+          1178,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4960467365,
+          0.0004587342,
+          -406.3213418106,
+          0.0009954152,
+          1.4946668086,
+          -93.0962860272
+        ],
+        "p90_px": 0.87,
+        "matches": 52
+      }
+    ],
+    "65": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f33r.jpg",
+        "pdf_size": [
+          1191,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.333361333,
+          -9.7512e-05,
+          -81.8416311414,
+          1.97554e-05,
+          1.3329502313,
+          -144.4920137628
+        ],
+        "p90_px": 0.14,
+        "matches": 61
+      }
+    ],
+    "66": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f33v.jpg",
+        "pdf_size": [
+          1184,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4278667989,
+          0.0002412969,
+          -344.8342311058,
+          -0.0005326938,
+          1.4287519142,
+          -89.9086578969
+        ],
+        "p90_px": 0.94,
+        "matches": 58
+      }
+    ],
+    "67": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f34r.jpg",
+        "pdf_size": [
+          1182,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3587352536,
+          -0.0004047478,
+          -75.749752274,
+          0.0006512522,
+          1.3579969474,
+          -84.0881467853
+        ],
+        "p90_px": 0.0,
+        "matches": 57
+      }
+    ],
+    "68": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f34v.jpg",
+        "pdf_size": [
+          1173,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4375914407,
+          0.0005167199,
+          -353.2344532737,
+          -0.002378487,
+          1.4357362715,
+          -201.4760012373
+        ],
+        "p90_px": 0.89,
+        "matches": 51
+      }
+    ],
+    "69": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f35r.jpg",
+        "pdf_size": [
+          1194,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.382010185,
+          -0.0008007006,
+          -69.790729204,
+          -0.0001964978,
+          1.3810645737,
+          -183.9590735004
+        ],
+        "p90_px": 0.0,
+        "matches": 57
+      }
+    ],
+    "70": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f35v.jpg",
+        "pdf_size": [
+          1185,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4797162415,
+          0.0013514778,
+          -408.7657688725,
+          0.0019944432,
+          1.4814063407,
+          -76.3131457323
+        ],
+        "p90_px": 1.16,
+        "matches": 63
+      }
+    ],
+    "71": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f36r.jpg",
+        "pdf_size": [
+          1185,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4437811892,
+          -0.0001711602,
+          -43.9988768273,
+          0.0002406383,
+          1.4394022076,
+          -200.1051131005
+        ],
+        "p90_px": 1.19,
+        "matches": 50
+      }
+    ],
+    "72": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f36v.jpg",
+        "pdf_size": [
+          1173,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5942137135,
+          0.0005598607,
+          -514.0122211489,
+          -0.0036061467,
+          1.5891827016,
+          -245.1742270227
+        ],
+        "p90_px": 1.8,
+        "matches": 43
+      }
+    ],
+    "73": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f37r.jpg",
+        "pdf_size": [
+          1187,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4993157427,
+          -0.0007554181,
+          -61.0075348025,
+          -6.08474e-05,
+          1.4973874698,
+          -275.4139839798
+        ],
+        "p90_px": 0.44,
+        "matches": 47
+      }
+    ],
+    "74": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f37v.jpg",
+        "pdf_size": [
+          1173,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5074763141,
+          -0.0002061999,
+          -406.0057861545,
+          -0.0011420222,
+          1.5039406079,
+          -127.4475943123
+        ],
+        "p90_px": 0.84,
+        "matches": 49
+      }
+    ],
+    "75": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f38r.jpg",
+        "pdf_size": [
+          1191,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5753153563,
+          0.0002312678,
+          -50.7920649341,
+          -0.0006918974,
+          1.5730687955,
+          -159.8663934279
+        ],
+        "p90_px": 1.29,
+        "matches": 46
+      }
+    ],
+    "76": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f38v.jpg",
+        "pdf_size": [
+          1197,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5327330397,
+          0.0002960391,
+          -440.0235906136,
+          -0.0013315683,
+          1.5318133063,
+          -81.3196781852
+        ],
+        "p90_px": 1.29,
+        "matches": 43
+      }
+    ],
+    "77": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f39r.jpg",
+        "pdf_size": [
+          1191,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3868678788,
+          4.80663e-05,
+          -50.4577080973,
+          0.0004966444,
+          1.3847651125,
+          -155.1788685229
+        ],
+        "p90_px": 0.38,
+        "matches": 68
+      }
+    ],
+    "78": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f39v.jpg",
+        "pdf_size": [
+          1175,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4105710278,
+          -0.0004262427,
+          -316.2478944085,
+          -0.000804897,
+          1.4074499906,
+          -166.6192340919
+        ],
+        "p90_px": 1.06,
+        "matches": 66
+      }
+    ],
+    "79": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f40r.jpg",
+        "pdf_size": [
+          1197,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4126188665,
+          0.0004833809,
+          -84.195131273,
+          9.44881e-05,
+          1.4094736421,
+          -185.8288482016
+        ],
+        "p90_px": 0.87,
+        "matches": 58
+      }
+    ],
+    "80": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f40v.jpg",
+        "pdf_size": [
+          1181,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3306687729,
+          0.0009709236,
+          -207.1370734041,
+          -0.0002042447,
+          1.3300851016,
+          -101.099832481
+        ],
+        "p90_px": 0.0,
+        "matches": 65
+      }
+    ],
+    "81": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f41r.jpg",
+        "pdf_size": [
+          1189,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4154211365,
+          -0.0004239317,
+          -72.6984025872,
+          -0.0008575975,
+          1.4143931527,
+          -87.8735278889
+        ],
+        "p90_px": 0.0,
+        "matches": 54
+      }
+    ],
+    "82": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f41v.jpg",
+        "pdf_size": [
+          1182,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4599461486,
+          0.0003364513,
+          -393.1055247468,
+          -0.0010336843,
+          1.4551129585,
+          -184.0442692262
+        ],
+        "p90_px": 0.63,
+        "matches": 50
+      }
+    ],
+    "83": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f42r.jpg",
+        "pdf_size": [
+          1185,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4083344224,
+          -0.0005099744,
+          -98.7417736047,
+          -0.0014499548,
+          1.4056008689,
+          -72.9339461653
+        ],
+        "p90_px": 0.0,
+        "matches": 54
+      }
+    ],
+    "84": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f42v.jpg",
+        "pdf_size": [
+          1162,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5668993131,
+          -0.0005798975,
+          -507.6040257074,
+          -0.0024138048,
+          1.5667921242,
+          -103.8297535924
+        ],
+        "p90_px": 0.34,
+        "matches": 53
+      }
+    ],
+    "85": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f43r.jpg",
+        "pdf_size": [
+          1179,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4013057976,
+          0.0002911258,
+          -55.9489339229,
+          0.0005541276,
+          1.4016900857,
+          -186.2612218704
+        ],
+        "p90_px": 1.12,
+        "matches": 46
+      }
+    ],
+    "86": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f43v.jpg",
+        "pdf_size": [
+          1166,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3891143286,
+          -0.0001677296,
+          -290.9674268758,
+          -0.0005000155,
+          1.3893524661,
+          -140.9317493911
+        ],
+        "p90_px": 0.5,
+        "matches": 55
+      }
+    ],
+    "87": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f44r.jpg",
+        "pdf_size": [
+          1262,
+          1632
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3733949043,
+          0.0018549221,
+          -71.4337274456,
+          0.0005754488,
+          1.3719840619,
+          -176.5011714026
+        ],
+        "p90_px": 0.0,
+        "matches": 35
+      }
+    ],
+    "88": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f44v.jpg",
+        "pdf_size": [
+          1173,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.6344594374,
+          0.0024169566,
+          -558.3612282213,
+          0.000250244,
+          1.6323012122,
+          -218.1175159771
+        ],
+        "p90_px": 1.08,
+        "matches": 36
+      }
+    ],
+    "89": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f45r.jpg",
+        "pdf_size": [
+          1188,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4584726401,
+          0.0011942955,
+          -105.8605444582,
+          -9.77971e-05,
+          1.4533846962,
+          -231.2418226088
+        ],
+        "p90_px": 1.48,
+        "matches": 51
+      }
+    ],
+    "90": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f45v.jpg",
+        "pdf_size": [
+          1187,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5357909922,
+          0.0002291666,
+          -439.181095759,
+          -0.0024248874,
+          1.5372221445,
+          -240.7888860995
+        ],
+        "p90_px": 1.4,
+        "matches": 42
+      }
+    ],
+    "91": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f46r.jpg",
+        "pdf_size": [
+          1200,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4411170322,
+          0.0004421959,
+          -57.8237264384,
+          -0.0005178785,
+          1.4389260662,
+          -156.101629125
+        ],
+        "p90_px": 1.61,
+        "matches": 60
+      }
+    ],
+    "92": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f46v.jpg",
+        "pdf_size": [
+          1182,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4713324711,
+          0.0006396146,
+          -310.071237043,
+          0.0001665609,
+          1.4708837747,
+          -150.7779887686
+        ],
+        "p90_px": 1.03,
+        "matches": 54
+      }
+    ],
+    "93": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f47r.jpg",
+        "pdf_size": [
+          1197,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4789966651,
+          -0.0002811439,
+          -60.0735974604,
+          0.0006423414,
+          1.4790037369,
+          -73.3625873477
+        ],
+        "p90_px": 1.19,
+        "matches": 49
+      }
+    ],
+    "94": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f47v.jpg",
+        "pdf_size": [
+          1191,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4437228777,
+          -0.0002939621,
+          -391.5487584856,
+          -0.0004099663,
+          1.4435655049,
+          -118.6164724139
+        ],
+        "p90_px": 1.0,
+        "matches": 50
+      }
+    ],
+    "95": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f48r.jpg",
+        "pdf_size": [
+          1201,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4558641177,
+          0.0006090227,
+          -89.291975879,
+          0.0001531718,
+          1.4550826592,
+          -166.4087037977
+        ],
+        "p90_px": 0.47,
+        "matches": 48
+      }
+    ],
+    "96": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f48v.jpg",
+        "pdf_size": [
+          600,
+          769
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.8274589459,
+          -0.001947868,
+          -353.4708561722,
+          0.001505438,
+          2.8295538276,
+          -204.7512817735
+        ],
+        "p90_px": 0.0,
+        "matches": 49
+      }
+    ],
+    "97": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f49r.jpg",
+        "pdf_size": [
+          1188,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3862073153,
+          -0.0003777876,
+          -142.2072774201,
+          0.0004799136,
+          1.383352068,
+          -98.9665325154
+        ],
+        "p90_px": 0.13,
+        "matches": 56
+      }
+    ],
+    "98": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f49v.jpg",
+        "pdf_size": [
+          1204,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4387600825,
+          0.0018491489,
+          -405.5342467322,
+          0.0001655346,
+          1.4409782569,
+          -52.3555788029
+        ],
+        "p90_px": 2.0,
+        "matches": 58
+      }
+    ],
+    "99": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f50r.jpg",
+        "pdf_size": [
+          1185,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4306167424,
+          -0.0001388948,
+          -90.7717246493,
+          -0.0002207369,
+          1.4294693152,
+          -175.4267341258
+        ],
+        "p90_px": 0.75,
+        "matches": 51
+      }
+    ],
+    "100": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f50v.jpg",
+        "pdf_size": [
+          1206,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4799983072,
+          0.0001833298,
+          -464.4217813094,
+          0.0023768752,
+          1.479161548,
+          -137.5581874346
+        ],
+        "p90_px": 1.48,
+        "matches": 51
+      }
+    ],
+    "101": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f51r.jpg",
+        "pdf_size": [
+          1179,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4093636069,
+          0.0007356293,
+          -158.6323065395,
+          0.0015028909,
+          1.4082848265,
+          -231.256184574
+        ],
+        "p90_px": 0.11,
+        "matches": 48
+      }
+    ],
+    "102": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f51v.jpg",
+        "pdf_size": [
+          1194,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3770541553,
+          -0.00011361,
+          -318.2472588646,
+          -0.0010508276,
+          1.3741427136,
+          -69.5837935293
+        ],
+        "p90_px": 0.0,
+        "matches": 59
+      }
+    ],
+    "103": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f52r.jpg",
+        "pdf_size": [
+          1175,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4370658657,
+          -0.0003168546,
+          -60.4832206627,
+          0.0016279264,
+          1.4404632844,
+          -194.4403663507
+        ],
+        "p90_px": 1.25,
+        "matches": 55
+      }
+    ],
+    "104": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f52v.jpg",
+        "pdf_size": [
+          1201,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.54806478,
+          -0.0005839204,
+          -527.9324035929,
+          0.0001764995,
+          1.5453764008,
+          -80.2806390779
+        ],
+        "p90_px": 1.18,
+        "matches": 51
+      }
+    ],
+    "105": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f53r.jpg",
+        "pdf_size": [
+          1172,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4815845337,
+          0.0007322071,
+          -54.5897830601,
+          -0.0005168329,
+          1.4806780274,
+          -74.8827571059
+        ],
+        "p90_px": 0.28,
+        "matches": 57
+      }
+    ],
+    "106": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f53v.jpg",
+        "pdf_size": [
+          1207,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5202478514,
+          -0.000970358,
+          -525.2452832689,
+          0.0014905284,
+          1.5239783077,
+          -269.6472303487
+        ],
+        "p90_px": 1.46,
+        "matches": 46
+      }
+    ],
+    "107": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f54r.jpg",
+        "pdf_size": [
+          1176,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.361564848,
+          -0.0002592053,
+          -55.6527757017,
+          -0.0006047087,
+          1.3614691477,
+          -114.9575976003
+        ],
+        "p90_px": 0.78,
+        "matches": 55
+      }
+    ],
+    "108": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f54v.jpg",
+        "pdf_size": [
+          1207,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4431365195,
+          1.517e-07,
+          -427.5420511003,
+          0.0001604976,
+          1.4399721979,
+          -223.718283372
+        ],
+        "p90_px": 1.27,
+        "matches": 56
+      }
+    ],
+    "109": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f55r.jpg",
+        "pdf_size": [
+          1172,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4268400916,
+          -4.24632e-05,
+          -57.3253024095,
+          0.0002167168,
+          1.4228689342,
+          -204.0850170979
+        ],
+        "p90_px": 0.0,
+        "matches": 58
+      }
+    ],
+    "110": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f55v.jpg",
+        "pdf_size": [
+          1216,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4959783756,
+          0.0007342778,
+          -444.8428811371,
+          -0.0013500841,
+          1.4965569203,
+          -86.3968002648
+        ],
+        "p90_px": 0.92,
+        "matches": 48
+      }
+    ],
+    "111": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f56r.jpg",
+        "pdf_size": [
+          1178,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3650455843,
+          -0.0003261151,
+          -96.5565262757,
+          0.0007246903,
+          1.3674386916,
+          -180.1116438356
+        ],
+        "p90_px": 1.5,
+        "matches": 49
+      }
+    ],
+    "112": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f56v.jpg",
+        "pdf_size": [
+          1216,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4050843908,
+          0.0004124524,
+          -384.1582226132,
+          0.0006897787,
+          1.4063357813,
+          -145.6448932659
+        ],
+        "p90_px": 0.98,
+        "matches": 51
+      }
+    ],
+    "113": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f57r.jpg",
+        "pdf_size": [
+          1172,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3146247726,
+          0.0003390216,
+          -78.1642386429,
+          1.4423e-05,
+          1.3154594076,
+          -95.6095482032
+        ],
+        "p90_px": 0.0,
+        "matches": 62
+      }
+    ],
+    "114": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f57v.jpg",
+        "pdf_size": [
+          1203,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3510633359,
+          -0.0003337025,
+          -303.5683803452,
+          -0.0003383943,
+          1.3491904181,
+          -157.5209132261
+        ],
+        "p90_px": 0.25,
+        "matches": 56
+      }
+    ],
+    "115": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f58r.jpg",
+        "pdf_size": [
+          1172,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5060988768,
+          0.0003770852,
+          -127.4939951998,
+          -0.0003518198,
+          1.5073543723,
+          -58.431760789
+        ],
+        "p90_px": 0.52,
+        "matches": 57
+      }
+    ],
+    "116": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f58v.jpg",
+        "pdf_size": [
+          1173,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5611102674,
+          -0.0005795506,
+          -472.2518474443,
+          0.0015366405,
+          1.5569577009,
+          -64.8578944886
+        ],
+        "p90_px": 1.68,
+        "matches": 56
+      }
+    ],
+    "117": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f65r.jpg",
+        "pdf_size": [
+          1166,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3373930087,
+          -0.0001866008,
+          -53.4159288888,
+          -0.0008779925,
+          1.3350165768,
+          -56.6085887065
+        ],
+        "p90_px": 0.86,
+        "matches": 56
+      }
+    ],
+    "118": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f65v.jpg",
+        "pdf_size": [
+          1191,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3149204684,
+          -0.0006521754,
+          -236.1992327513,
+          -0.0002913885,
+          1.3149771104,
+          -105.9768993574
+        ],
+        "p90_px": 0.12,
+        "matches": 66
+      }
+    ],
+    "119": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f66r.jpg",
+        "pdf_size": [
+          1172,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.395005192,
+          -0.000419932,
+          -29.9171284771,
+          -0.0004924611,
+          1.3936080565,
+          -121.5827419607
+        ],
+        "p90_px": 1.02,
+        "matches": 53
+      }
+    ],
+    "120": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f66v.jpg",
+        "pdf_size": [
+          1187,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4635591146,
+          0.0002151183,
+          -375.4576243052,
+          0.0012911212,
+          1.4599071236,
+          -205.7212892081
+        ],
+        "p90_px": 1.11,
+        "matches": 52
+      }
+    ],
+    "121": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f67r1.jpg",
+        "pdf_size": [
+          1537,
+          1217
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.7457442471,
+          0.0002023533,
+          -51.9488150852,
+          -3.19243e-05,
+          1.7512933024,
+          -113.9819910974
+        ],
+        "p90_px": 1.14,
+        "matches": 54
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f67r2.jpg",
+        "pdf_size": [
+          1537,
+          1217
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.6904834721,
+          -0.0004391578,
+          -1314.0478700586,
+          -0.000436675,
+          1.6961474501,
+          -110.4279971329
+        ],
+        "p90_px": 0.16,
+        "matches": 64
+      }
+    ],
+    "122": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f67v2.jpg",
+        "pdf_size": [
+          1537,
+          1194
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.764604155,
+          -0.0002875597,
+          -72.7657663306,
+          -0.0004352373,
+          1.7670584026,
+          -75.7284494407
+        ],
+        "p90_px": 0.54,
+        "matches": 47
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f67v1.jpg",
+        "pdf_size": [
+          1537,
+          1194
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.7776980242,
+          0.0011104129,
+          -1365.5664558732,
+          -0.0004418388,
+          1.7802486106,
+          -134.8272488956
+        ],
+        "p90_px": 0.0,
+        "matches": 68
+      }
+    ],
+    "123": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f68r1.jpg",
+        "pdf_size": [
+          2304,
+          1125
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.927978872,
+          -0.0010684945,
+          -49.454950274,
+          0.0021582634,
+          1.9343523237,
+          -101.8123065809
+        ],
+        "p90_px": 0.0,
+        "matches": 38
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f68r2.jpg",
+        "pdf_size": [
+          2304,
+          1125
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.1748044715,
+          0.0029195499,
+          -1518.5504838524,
+          -0.0007390026,
+          2.1796400531,
+          -214.3719905128
+        ],
+        "p90_px": 0.0,
+        "matches": 31
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f68r3.jpg",
+        "pdf_size": [
+          2304,
+          1125
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.7569700851,
+          0.0009915832,
+          -2354.9087080913,
+          0.0004822402,
+          1.760777198,
+          -112.4095490046
+        ],
+        "p90_px": 0.0,
+        "matches": 59
+      }
+    ],
+    "124": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f68v3.jpg",
+        "pdf_size": [
+          2304,
+          1097
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.7856371789,
+          0.0006256941,
+          -276.8897233302,
+          0.0004589666,
+          1.7852225963,
+          -99.8131602208
+        ],
+        "p90_px": 0.09,
+        "matches": 60
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f68v2.jpg",
+        "pdf_size": [
+          2304,
+          1097
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.2779051861,
+          0.0018465049,
+          -2321.0571514937,
+          -0.0006712149,
+          2.2877699647,
+          -174.5172689979
+        ],
+        "p90_px": 0.0,
+        "matches": 34
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f68v1.jpg",
+        "pdf_size": [
+          2304,
+          1097
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.9999917901,
+          -0.0019571798,
+          -3240.9490264992,
+          -0.0026504157,
+          1.9955522328,
+          -168.873080574
+        ],
+        "p90_px": 0.0,
+        "matches": 41
+      }
+    ],
+    "125": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f69r.jpg",
+        "pdf_size": [
+          1153,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4716431228,
+          -0.0010831491,
+          -83.1388858558,
+          -8.19636e-05,
+          1.4728521243,
+          -163.8912722141
+        ],
+        "p90_px": 0.79,
+        "matches": 51
+      }
+    ],
+    "126": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f69v.jpg",
+        "pdf_size": [
+          1537,
+          716
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.1398324461,
+          -0.0025438174,
+          -374.7164794315,
+          -0.003799004,
+          3.1426553707,
+          -193.7467978819
+        ],
+        "p90_px": 0.59,
+        "matches": 38
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f70r2.jpg",
+        "pdf_size": [
+          1537,
+          716
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.7954290194,
+          -0.0044650536,
+          -2551.1600117266,
+          -0.000749739,
+          2.7922254826,
+          -84.2026612121
+        ],
+        "p90_px": 0.59,
+        "matches": 46
+      }
+    ],
+    "127": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f70v2.jpg",
+        "pdf_size": [
+          1537,
+          1510
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3052704062,
+          -0.0002806479,
+          -381.0496753229,
+          -0.0023538102,
+          1.3061336161,
+          -113.3487825534
+        ],
+        "p90_px": 3.08,
+        "matches": 36
+      }
+    ],
+    "128": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f70v1.jpg",
+        "pdf_size": [
+          1197,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.357364103,
+          0.0008856441,
+          -284.8299637287,
+          -0.0007500006,
+          1.3555399829,
+          -122.978905541
+        ],
+        "p90_px": 1.14,
+        "matches": 54
+      }
+    ],
+    "129": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f71r.jpg",
+        "pdf_size": [
+          1159,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3336057622,
+          0.0003045148,
+          -36.7414053798,
+          -7.14303e-05,
+          1.3339078371,
+          -114.794055457
+        ],
+        "p90_px": 0.0,
+        "matches": 56
+      }
+    ],
+    "130": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f71v.jpg",
+        "pdf_size": [
+          1537,
+          712
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.9122380075,
+          -0.012222396,
+          -274.3384435084,
+          0.002981292,
+          2.9025668539,
+          -114.6615573541
+        ],
+        "p90_px": 0.9,
+        "matches": 38
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f72r2.jpg",
+        "pdf_size": [
+          1537,
+          712
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.1363346205,
+          -0.0525874485,
+          -3034.8159578727,
+          0.0517665428,
+          3.1034887244,
+          -165.8461718317
+        ],
+        "p90_px": 1.63,
+        "matches": 27
+      }
+    ],
+    "132": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f72v1.jpg",
+        "pdf_size": [
+          1181,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3985125321,
+          0.0001837819,
+          -333.7876882281,
+          0.000302162,
+          1.3983510318,
+          -113.7742518115
+        ],
+        "p90_px": 0.0,
+        "matches": 70
+      }
+    ],
+    "133": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f73r.jpg",
+        "pdf_size": [
+          1160,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4684603595,
+          0.0004607154,
+          -124.5452785443,
+          0.0003342623,
+          1.4678112573,
+          -149.1329153084
+        ],
+        "p90_px": 0.51,
+        "matches": 47
+      }
+    ],
+    "134": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f73v.jpg",
+        "pdf_size": [
+          1241,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.544813132,
+          -0.0004773475,
+          -503.5846202582,
+          0.0018788519,
+          1.5429198075,
+          -133.8569506566
+        ],
+        "p90_px": 1.05,
+        "matches": 57
+      }
+    ],
+    "135": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f75r.jpg",
+        "pdf_size": [
+          1163,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3949085926,
+          -0.0001301745,
+          -163.5042580772,
+          -0.0015467642,
+          1.3947624574,
+          -108.4917189292
+        ],
+        "p90_px": 0.89,
+        "matches": 63
+      }
+    ],
+    "136": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f75v.jpg",
+        "pdf_size": [
+          1216,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.428598086,
+          -0.0010469005,
+          -422.2923455823,
+          -6.19792e-05,
+          1.4320612315,
+          -163.4893267546
+        ],
+        "p90_px": 0.54,
+        "matches": 56
+      }
+    ],
+    "137": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f76r.jpg",
+        "pdf_size": [
+          1154,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4336771085,
+          -0.0005527902,
+          -111.934532527,
+          0.0003550779,
+          1.4338557933,
+          -98.2131612445
+        ],
+        "p90_px": 0.0,
+        "matches": 63
+      }
+    ],
+    "138": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f76v.jpg",
+        "pdf_size": [
+          1222,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4270343808,
+          -0.000356968,
+          -438.232988327,
+          -0.000620699,
+          1.4278221616,
+          -88.5151862388
+        ],
+        "p90_px": 1.05,
+        "matches": 69
+      }
+    ],
+    "139": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f77r.jpg",
+        "pdf_size": [
+          1157,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3892177782,
+          0.0001752124,
+          -79.6698864715,
+          -0.0010415198,
+          1.3893989865,
+          -98.2354339488
+        ],
+        "p90_px": 0.86,
+        "matches": 63
+      }
+    ],
+    "140": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f77v.jpg",
+        "pdf_size": [
+          1213,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4500955327,
+          0.0004606657,
+          -449.6547128922,
+          0.0018900731,
+          1.4526461718,
+          -89.9298071319
+        ],
+        "p90_px": 0.88,
+        "matches": 62
+      }
+    ],
+    "141": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f78r.jpg",
+        "pdf_size": [
+          1153,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4436202788,
+          -0.0002764776,
+          -72.7817605098,
+          -0.0007635904,
+          1.4449651443,
+          -102.5236304538
+        ],
+        "p90_px": 0.96,
+        "matches": 60
+      }
+    ],
+    "142": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f78v.jpg",
+        "pdf_size": [
+          1222,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.546593399,
+          -0.0008823908,
+          -571.3522901944,
+          -0.0008207403,
+          1.545397199,
+          -157.3612576548
+        ],
+        "p90_px": 1.14,
+        "matches": 52
+      }
+    ],
+    "143": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f79r.jpg",
+        "pdf_size": [
+          1153,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.436033491,
+          -4.46306e-05,
+          -49.3827719197,
+          -0.0003036804,
+          1.4342710104,
+          -123.4217470728
+        ],
+        "p90_px": 0.19,
+        "matches": 66
+      }
+    ],
+    "144": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f79v.jpg",
+        "pdf_size": [
+          1214,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4812429727,
+          0.0003632388,
+          -466.5803354135,
+          0.0015979434,
+          1.4814465449,
+          -137.9636521264
+        ],
+        "p90_px": 1.55,
+        "matches": 56
+      }
+    ],
+    "145": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f80r.jpg",
+        "pdf_size": [
+          1157,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3960422341,
+          -0.0007635658,
+          -61.8729196798,
+          -6.7426e-06,
+          1.3976464043,
+          -38.5915479038
+        ],
+        "p90_px": 1.13,
+        "matches": 70
+      }
+    ],
+    "146": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f80v.jpg",
+        "pdf_size": [
+          1234,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4529073928,
+          -0.0007556948,
+          -466.3509903908,
+          1.37187e-05,
+          1.4543838869,
+          -86.4734294221
+        ],
+        "p90_px": 0.0,
+        "matches": 66
+      }
+    ],
+    "147": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f81r.jpg",
+        "pdf_size": [
+          1150,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4987078316,
+          0.000142251,
+          -64.7776919808,
+          -0.0016818204,
+          1.4990672086,
+          -148.6365772553
+        ],
+        "p90_px": 0.83,
+        "matches": 51
+      }
+    ],
+    "148": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f81v.jpg",
+        "pdf_size": [
+          1223,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5828973798,
+          0.0008181204,
+          -601.5132464479,
+          -0.0009744983,
+          1.5810191973,
+          -217.0496321784
+        ],
+        "p90_px": 1.43,
+        "matches": 55
+      }
+    ],
+    "149": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f82r.jpg",
+        "pdf_size": [
+          1159,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3877731211,
+          8.65056e-05,
+          -43.0803768918,
+          0.0011578211,
+          1.3871635841,
+          -209.2891630563
+        ],
+        "p90_px": 1.36,
+        "matches": 69
+      }
+    ],
+    "150": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f82v.jpg",
+        "pdf_size": [
+          1225,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.502132807,
+          -0.002483559,
+          -520.8165230566,
+          -0.0010289414,
+          1.5032080057,
+          -113.8319224841
+        ],
+        "p90_px": 1.09,
+        "matches": 64
+      }
+    ],
+    "151": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f83r.jpg",
+        "pdf_size": [
+          1166,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4444663873,
+          0.001190981,
+          -71.4846427439,
+          0.0001098319,
+          1.4429882459,
+          -104.017447011
+        ],
+        "p90_px": 0.78,
+        "matches": 61
+      }
+    ],
+    "152": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f83v.jpg",
+        "pdf_size": [
+          1223,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4449769557,
+          0.0002112338,
+          -417.4074299867,
+          -7.93985e-05,
+          1.4441457718,
+          -85.1888511636
+        ],
+        "p90_px": 0.92,
+        "matches": 55
+      }
+    ],
+    "153": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f84r.jpg",
+        "pdf_size": [
+          1144,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3513875208,
+          -0.000134532,
+          -39.1543661277,
+          -0.0004189367,
+          1.3486130646,
+          -98.8982509625
+        ],
+        "p90_px": 0.84,
+        "matches": 68
+      }
+    ],
+    "154": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f84v.jpg",
+        "pdf_size": [
+          1228,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4665425567,
+          -0.0005782064,
+          -487.4522577494,
+          -0.0014366758,
+          1.4674523201,
+          -81.6332048765
+        ],
+        "p90_px": 1.06,
+        "matches": 67
+      }
+    ],
+    "155": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f85r1.jpg",
+        "pdf_size": [
+          1142,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.6047050922,
+          0.0002108207,
+          -154.8827274386,
+          0.0014090102,
+          1.6001788611,
+          -212.1191926333
+        ],
+        "p90_px": 1.27,
+        "matches": 43
+      }
+    ],
+    "156": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f85r2.jpg",
+        "pdf_size": [
+          1537,
+          795
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.722864707,
+          0.0017847693,
+          -390.5792646796,
+          0.000649992,
+          2.7227993903,
+          -208.278636767
+        ],
+        "p90_px": 0.75,
+        "matches": 57
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f86v4.jpg",
+        "pdf_size": [
+          1537,
+          795
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.7612046001,
+          0.0019653988,
+          -1762.3949273299,
+          0.0042828933,
+          2.763449283,
+          -163.7645211215
+        ],
+        "p90_px": 0.84,
+        "matches": 42
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f86v6.jpg",
+        "pdf_size": [
+          1537,
+          795
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.1439496353,
+          -0.0006235385,
+          -3489.3486567389,
+          -0.0017081138,
+          3.1368919822,
+          -160.0902048122
+        ],
+        "p90_px": 0.0,
+        "matches": 45
+      }
+    ],
+    "157": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f86v5.jpg",
+        "pdf_size": [
+          1537,
+          1182
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.3309023958,
+          0.0004837149,
+          -182.8901816845,
+          -0.0003980874,
+          2.33095677,
+          -245.8570355087
+        ],
+        "p90_px": 0.85,
+        "matches": 40
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f86v3.jpg",
+        "pdf_size": [
+          1537,
+          1182
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.6921781185,
+          0.0004410189,
+          -1112.6214487804,
+          -0.0009343777,
+          1.6940487881,
+          -75.8267960893
+        ],
+        "p90_px": 0.0,
+        "matches": 70
+      }
+    ],
+    "159": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f87r.jpg",
+        "pdf_size": [
+          1142,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.5071772034,
+          -0.0007351027,
+          -210.8024667143,
+          0.0011546852,
+          1.5018369308,
+          -62.3945047477
+        ],
+        "p90_px": 0.64,
+        "matches": 52
+      }
+    ],
+    "160": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f87v.jpg",
+        "pdf_size": [
+          1721,
+          2304
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          0.9302988432,
+          0.0001624781,
+          -300.0930947004,
+          -0.0003284198,
+          0.9299230547,
+          -198.6436603408
+        ],
+        "p90_px": 1.27,
+        "matches": 60
+      }
+    ],
+    "161": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f88r.jpg",
+        "pdf_size": [
+          1139,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3653010237,
+          -0.0004120472,
+          -97.5696392533,
+          0.0006441733,
+          1.3645246654,
+          -98.452915609
+        ],
+        "p90_px": 0.0,
+        "matches": 66
+      }
+    ],
+    "162": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f88v.jpg",
+        "pdf_size": [
+          1537,
+          647
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.3421110486,
+          -0.0002967646,
+          -407.1405637747,
+          -0.0007134956,
+          3.3342819182,
+          -109.8015298497
+        ],
+        "p90_px": 0.83,
+        "matches": 45
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f89r1.jpg",
+        "pdf_size": [
+          1537,
+          647
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.2807546958,
+          -0.0021090973,
+          -1687.4394032868,
+          -0.0037528284,
+          3.2743324233,
+          -90.6002979524
+        ],
+        "p90_px": 0.11,
+        "matches": 41
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f89r2.jpg",
+        "pdf_size": [
+          1537,
+          647
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.0945346509,
+          -0.0022882239,
+          -2929.1007803048,
+          -0.0015603803,
+          3.0961348766,
+          -70.4929557403
+        ],
+        "p90_px": 0.0,
+        "matches": 56
+      }
+    ],
+    "165": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f90v2.jpg",
+        "pdf_size": [
+          1123,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4829095652,
+          -0.0003812497,
+          -246.7663839148,
+          0.0004952464,
+          1.4834606477,
+          -151.8497910987
+        ],
+        "p90_px": 1.37,
+        "matches": 53
+      }
+    ],
+    "166": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f90v1.jpg",
+        "pdf_size": [
+          1245,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3757287798,
+          -0.0002395724,
+          -374.9354627983,
+          0.0010399388,
+          1.3758345776,
+          -95.6404652128
+        ],
+        "p90_px": 0.41,
+        "matches": 58
+      }
+    ],
+    "167": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f93r.jpg",
+        "pdf_size": [
+          1110,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4384320547,
+          -3.98964e-05,
+          -132.5324268012,
+          0.0006081679,
+          1.4341202658,
+          -145.5256491352
+        ],
+        "p90_px": 0.0,
+        "matches": 61
+      }
+    ],
+    "168": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f93v.jpg",
+        "pdf_size": [
+          1256,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4782715437,
+          -0.0001489663,
+          -517.3946851807,
+          0.0004810295,
+          1.4780445366,
+          -124.0173964896
+        ],
+        "p90_px": 1.36,
+        "matches": 63
+      }
+    ],
+    "169": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f94r.jpg",
+        "pdf_size": [
+          1100,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4196169047,
+          2.19353e-05,
+          -71.7452104786,
+          -6.48954e-05,
+          1.4205422476,
+          -228.598464495
+        ],
+        "p90_px": 0.0,
+        "matches": 52
+      }
+    ],
+    "170": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f94v.jpg",
+        "pdf_size": [
+          1537,
+          784
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.8234166852,
+          -0.0002467498,
+          -400.6212420529,
+          -0.0005795833,
+          2.8225662962,
+          -299.858474491
+        ],
+        "p90_px": 0.71,
+        "matches": 50
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f95r1.jpg",
+        "pdf_size": [
+          1537,
+          784
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.999965293,
+          -0.0010214457,
+          -1916.7484579732,
+          0.0016397226,
+          2.9875952915,
+          -263.6611179945
+        ],
+        "p90_px": 0.55,
+        "matches": 33
+      },
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f95r2.jpg",
+        "pdf_size": [
+          1537,
+          784
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          3.2459987774,
+          0.0025369254,
+          -3580.8730190628,
+          -0.0085919872,
+          3.2528235876,
+          -330.506607077
+        ],
+        "p90_px": 0.43,
+        "matches": 39
+      }
+    ],
+    "171": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f95v2.jpg",
+        "pdf_size": [
+          1107,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.6127242758,
+          0.0016990997,
+          -331.8190911994,
+          -0.0013813346,
+          1.6113300573,
+          -365.1579975708
+        ],
+        "p90_px": 0.81,
+        "matches": 50
+      }
+    ],
+    "172": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f95v1.jpg",
+        "pdf_size": [
+          1247,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.421949834,
+          0.0009227045,
+          -443.1304650115,
+          -0.0002111234,
+          1.4242489682,
+          -231.4219366489
+        ],
+        "p90_px": 1.65,
+        "matches": 61
+      }
+    ],
+    "173": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f96r.jpg",
+        "pdf_size": [
+          1104,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4054876777,
+          -0.0002090831,
+          -97.3283519898,
+          -0.0009789364,
+          1.4046649935,
+          -186.302358701
+        ],
+        "p90_px": 0.0,
+        "matches": 65
+      }
+    ],
+    "174": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f96v.jpg",
+        "pdf_size": [
+          1275,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4169325693,
+          -0.0001979793,
+          -464.4369306322,
+          -0.0007493055,
+          1.4165353165,
+          -128.8931409898
+        ],
+        "p90_px": 1.02,
+        "matches": 51
+      }
+    ],
+    "175": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f99r.jpg",
+        "pdf_size": [
+          1104,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3186583091,
+          -0.0002364501,
+          -54.4968205845,
+          2.18251e-05,
+          1.3175872852,
+          -100.2646994867
+        ],
+        "p90_px": 0.99,
+        "matches": 80
+      }
+    ],
+    "176": [
+      {
+        "archive": "voynich_scans_part02.zip",
+        "image": "voynich/pages/f99v.jpg",
+        "pdf_size": [
+          1279,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3985471488,
+          -0.0003110902,
+          -458.1171571511,
+          -0.0006836946,
+          1.3975612104,
+          -41.4273014862
+        ],
+        "p90_px": 1.35,
+        "matches": 62
+      }
+    ],
+    "177": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f100r.jpg",
+        "pdf_size": [
+          1109,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3571025207,
+          0.0005358632,
+          -55.5803909039,
+          0.0004308404,
+          1.357831656,
+          -87.351292875
+        ],
+        "p90_px": 0.73,
+        "matches": 62
+      }
+    ],
+    "181": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f102v2.jpg",
+        "pdf_size": [
+          1226,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.2995222146,
+          0.0002916954,
+          -139.5165234219,
+          -0.0006681378,
+          1.298662459,
+          -148.89748576
+        ],
+        "p90_px": 0.72,
+        "matches": 78
+      }
+    ],
+    "182": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f102v1.jpg",
+        "pdf_size": [
+          1241,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3868279078,
+          -0.0009582393,
+          -382.6986792597,
+          -0.0006774575,
+          1.3855417418,
+          -159.2043452555
+        ],
+        "p90_px": 1.43,
+        "matches": 62
+      }
+    ],
+    "183": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f103r.jpg",
+        "pdf_size": [
+          1097,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4208941367,
+          0.000195873,
+          -103.6915343112,
+          -2.77067e-05,
+          1.4225986573,
+          -110.6664497235
+        ],
+        "p90_px": 0.93,
+        "matches": 63
+      }
+    ],
+    "184": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f103v.jpg",
+        "pdf_size": [
+          1266,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4349785003,
+          0.0006258734,
+          -497.6416731313,
+          -0.0019859835,
+          1.4339950628,
+          -66.2247397413
+        ],
+        "p90_px": 1.62,
+        "matches": 64
+      }
+    ],
+    "185": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f104r.jpg",
+        "pdf_size": [
+          600,
+          769
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          2.6708659867,
+          0.0005493172,
+          -151.5349311272,
+          -0.0002154759,
+          2.6720300343,
+          -84.3374818572
+        ],
+        "p90_px": 0.0,
+        "matches": 66
+      }
+    ],
+    "186": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f104v.jpg",
+        "pdf_size": [
+          1294,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4281874044,
+          -0.0025278916,
+          -485.4334085269,
+          -0.0001859148,
+          1.4284762438,
+          -64.7093581822
+        ],
+        "p90_px": 0.94,
+        "matches": 63
+      }
+    ],
+    "187": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f105r.jpg",
+        "pdf_size": [
+          1084,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3569498029,
+          -6.79615e-05,
+          -81.1424753931,
+          -0.0002561796,
+          1.3577903022,
+          -143.4560367721
+        ],
+        "p90_px": 0.88,
+        "matches": 75
+      }
+    ],
+    "188": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f105v.jpg",
+        "pdf_size": [
+          1278,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4066269848,
+          2.03738e-05,
+          -446.8166258008,
+          0.0001239084,
+          1.4070033731,
+          -73.5309387084
+        ],
+        "p90_px": 0.84,
+        "matches": 56
+      }
+    ],
+    "189": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f106r.jpg",
+        "pdf_size": [
+          1094,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3895397832,
+          0.0003004553,
+          -102.4885608733,
+          0.0004239114,
+          1.3866641037,
+          -111.9972294043
+        ],
+        "p90_px": 1.65,
+        "matches": 68
+      }
+    ],
+    "190": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f106v.jpg",
+        "pdf_size": [
+          1260,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3666341162,
+          -0.0003528288,
+          -449.1817383179,
+          -0.001198392,
+          1.3678507067,
+          -77.0038973038
+        ],
+        "p90_px": 1.05,
+        "matches": 73
+      }
+    ],
+    "191": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f107r.jpg",
+        "pdf_size": [
+          1082,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3793042289,
+          -0.0001347869,
+          -73.5236057329,
+          0.0001373483,
+          1.3795342826,
+          -89.9850024387
+        ],
+        "p90_px": 0.0,
+        "matches": 69
+      }
+    ],
+    "192": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f107v.jpg",
+        "pdf_size": [
+          1269,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3812928234,
+          -0.0006321067,
+          -412.0413391151,
+          -0.0008175523,
+          1.3808534266,
+          -61.2796175916
+        ],
+        "p90_px": 0.0,
+        "matches": 63
+      }
+    ],
+    "193": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f108r.jpg",
+        "pdf_size": [
+          1069,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.432225914,
+          0.0002010469,
+          -45.3782199245,
+          -0.0001796836,
+          1.429733701,
+          -119.011802172
+        ],
+        "p90_px": 0.0,
+        "matches": 64
+      }
+    ],
+    "194": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f108v.jpg",
+        "pdf_size": [
+          1275,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4148043149,
+          0.0002381703,
+          -468.813458586,
+          -0.0008438885,
+          1.4125319047,
+          -79.2651734912
+        ],
+        "p90_px": 1.06,
+        "matches": 62
+      }
+    ],
+    "195": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f111r.jpg",
+        "pdf_size": [
+          1082,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4316882467,
+          0.0003009604,
+          -56.9796140898,
+          0.0002013545,
+          1.4308285727,
+          -101.85602599
+        ],
+        "p90_px": 0.0,
+        "matches": 65
+      }
+    ],
+    "196": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f111v.jpg",
+        "pdf_size": [
+          1142,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4228586689,
+          8.32994e-05,
+          -293.3903436977,
+          9.10412e-05,
+          1.4205869207,
+          -71.1488352923
+        ],
+        "p90_px": 0.0,
+        "matches": 70
+      }
+    ],
+    "197": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f112r.jpg",
+        "pdf_size": [
+          1087,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4683012644,
+          0.000193365,
+          -50.8355545889,
+          0.0011068637,
+          1.4667355681,
+          -93.9454734812
+        ],
+        "p90_px": 0.0,
+        "matches": 65
+      }
+    ],
+    "198": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f112v.jpg",
+        "pdf_size": [
+          1150,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4120546129,
+          -0.0008043246,
+          -294.0801795923,
+          -0.0007318995,
+          1.4074400715,
+          -83.8235529575
+        ],
+        "p90_px": 0.0,
+        "matches": 63
+      }
+    ],
+    "199": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f113r.jpg",
+        "pdf_size": [
+          1079,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3736223426,
+          0.0001631297,
+          -42.40670217,
+          -6.57686e-05,
+          1.3714838659,
+          -103.0861961479
+        ],
+        "p90_px": 0.72,
+        "matches": 65
+      }
+    ],
+    "200": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f113v.jpg",
+        "pdf_size": [
+          1150,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.375503177,
+          0.0002100083,
+          -218.147883509,
+          0.0003576185,
+          1.3750424671,
+          -65.9049946117
+        ],
+        "p90_px": 0.0,
+        "matches": 69
+      }
+    ],
+    "201": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f114r.jpg",
+        "pdf_size": [
+          1081,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4153692721,
+          0.0003839874,
+          -33.948764528,
+          0.0008536591,
+          1.4118279311,
+          -79.3786491283
+        ],
+        "p90_px": 0.0,
+        "matches": 69
+      }
+    ],
+    "202": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f114v.jpg",
+        "pdf_size": [
+          1129,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3984914434,
+          -0.0005607188,
+          -251.9906668465,
+          0.0001695819,
+          1.3980932758,
+          -85.3958528778
+        ],
+        "p90_px": 0.81,
+        "matches": 63
+      }
+    ],
+    "203": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f115r.jpg",
+        "pdf_size": [
+          1079,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.4210199889,
+          -0.0004985839,
+          -34.1127292819,
+          -0.0007287394,
+          1.4199944957,
+          -122.7759707677
+        ],
+        "p90_px": 0.16,
+        "matches": 64
+      }
+    ],
+    "204": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f115v.jpg",
+        "pdf_size": [
+          1138,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.3498026366,
+          -9.8184e-06,
+          -190.6047204807,
+          -0.0002287336,
+          1.3475454278,
+          -92.476431598
+        ],
+        "p90_px": 0.0,
+        "matches": 67
+      }
+    ],
+    "205": [
+      {
+        "archive": "voynich_scans_part01.zip",
+        "image": "voynich/pages/f116r.jpg",
+        "pdf_size": [
+          1072,
+          1537
+        ],
+        "source_size": [
+          1272,
+          1800
+        ],
+        "inverse": [
+          1.43921652,
+          0.0002894935,
+          -36.938845216,
+          -0.0004259916,
+          1.4392311212,
+          -130.4961630564
+        ],
+        "p90_px": 1.02,
+        "matches": 63
+      }
+    ]
+  }
+}

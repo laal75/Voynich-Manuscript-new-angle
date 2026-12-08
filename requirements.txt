@@ -1,0 +1,3 @@
+fonttools
+numpy
+Pillow>=9.1
